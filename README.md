@@ -6,14 +6,14 @@ _Open WebUI Chat Analyzer_
 
 This is a simple tool to analyze chats from Open WebUI. It provides a user-friendly interface to visualize and understand chat data.
 
-# ➣ [Click here to use the online version](https://dziban303.github.io/owchats/chat-analyzer.html)
+# ➣ [Click here to use the online version](https://dziban303.github.io/owchats/owchats.html)
 
 ## Getting Started
 
 There are a few ways to use this tool:
 
-1. **Locally with your own chat data**: Download the [chat-analyzer.html](chat-analyzer.html) file, double click it to open it in your browser. Simply drag and drop your JSON file onto the upload area, or click it to open the file selector.
-2. **Use the Github-hosted copy**: The page is [hosted on Github](https://dziban303.github.io/owchats/chat-analyzer.html) for ease of use. I'd recommend using a local copy though.
+1. **Locally with your own chat data**: Download the [owchats.html](owchats.html) file, double click it to open it in your browser. Simply drag and drop your JSON file onto the upload area, or click it to open the file selector.
+2. **Use the Github-hosted copy**: The page is [hosted on Github](https://dziban303.github.io/owchats/owchats.html) for ease of use. I'd recommend using a local copy though.
 3. **Use the default sample file**. Click **Use Sample Data** to load [six synthetic chats](all-chats.json). Just to try it out.
 
 The sample loads when the analyzer is served over HTTP, including on GitHub Pages. To try it locally, run `python -m http.server 8000` from the repository root and open [the analyzer](http://localhost:8000/chat-analyzer.html).
